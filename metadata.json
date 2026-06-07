@@ -1,0 +1,6 @@
+{
+  "name": "Diwan Al-Chocolate",
+  "description": "Comprehensive chocolate inventory management, smart pricing calculator, customer balance tracker, and expense monitor with Syrian Pound exchange rate support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
